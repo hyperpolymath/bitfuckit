@@ -39,7 +39,7 @@ jobs:
             LICENSE
 
       - name: Create Release
-        uses: softprops/action-gh-release@v3.0.4
+        uses: softprops/action-gh-release@v3.0.5
         with:
           files: dist/*
           generate_release_notes: true
